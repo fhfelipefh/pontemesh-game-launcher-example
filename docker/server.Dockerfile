@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 FROM scratch AS server-source
-ADD https://github.com/fhfelipefh/pontemesh-server.git#5ea3ab9a3c5986052466bcb0fe76e0a72a747a17 /source
+ADD https://github.com/fhfelipefh/pontemesh-server.git#347893d4e3b62d8c90d8ffa725e6be06fd205ebd /source
 
 FROM node:22-bookworm-slim AS web-build
 WORKDIR /app/web

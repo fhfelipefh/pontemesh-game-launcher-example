@@ -238,16 +238,17 @@ impl GameLauncher {
                     .clone()
                     .into_iter()
                     .collect(),
-                listen_addr: None,
-                announce_addr: None,
+                ..P2pConfig::default()
             },
             None => P2pConfig::default(),
         };
-        PontemeshClient::new(PontemeshClientConfig {
-            origin_url: self.config.origin_url.clone(),
-            application_token: self.config.application_token.clone(),
-            p2p,
-        })
+        PontemeshClient::new(
+            PontemeshClientConfig::new(
+                self.config.origin_url.clone(),
+                self.config.application_token.clone(),
+            )
+            .with_p2p(p2p),
+        )
         .map_err(|error| error.to_string())
     }
 }

@@ -121,7 +121,8 @@ fn load_or_create_admin_password() -> Result<String, String> {
             .map(|value| value.trim().to_owned())
             .map_err(|error| error.to_string());
     }
-    let password = Alphanumeric.sample_string(&mut rand::rng(), 48);
+    // The suffix covers the character classes the Server password policy requires.
+    let password = format!("{}aA1!", Alphanumeric.sample_string(&mut rand::rng(), 44));
     write_secret(&path, &password)?;
     Ok(password)
 }
