@@ -7,7 +7,7 @@ repository = "https://github.com/fhfelipefh/pontemesh-game-launcher-example"
 default-run = "pontemesh-game-launcher-example"
 
 [dependencies]
-pontemesh-sdk-core = "0.4.0"
+pontemesh-sdk-core = "0.4.1"
 fs2 = "0.4"
 rand = "0.10"
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "multipart", "rustls-tls"] }

@@ -2281,9 +2281,9 @@ dependencies = [
 
 [[package]]
 name = "pontemesh-sdk-core"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f4f4b61d4e8990c6016904f7212213f86cbc1659447bcf2a0ad3f54689af245b"
+checksum = "6b9cbe407eb3a949f41011fe8d890a8abd14aca671290c22e833529a60b046ac"
 dependencies = [
  "base64 0.23.1",
  "fs2",
