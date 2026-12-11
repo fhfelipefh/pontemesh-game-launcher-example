@@ -778,7 +778,7 @@ impl LauncherApp {
                                 egui::Color32::LIGHT_BLUE
                             };
                             ui.label(egui::RichText::new(format!("[{}]", source)).color(source_color));
-                            let mb = **bytes as f64 / (1024.0 * 1024.0);
+                            let mb = *bytes as f64 / (1024.0 * 1024.0);
                             ui.label(format!("{:.2} MB transferred", mb));
                         });
                     }
