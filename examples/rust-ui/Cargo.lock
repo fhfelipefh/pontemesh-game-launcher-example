@@ -4097,7 +4097,7 @@ dependencies = [
 
 [[package]]
 name = "pontemesh-game-launcher-ui"
-version = "0.4.1"
+version = "0.5.0"
 dependencies = [
  "chrono",
  "dotenvy",
@@ -4117,9 +4117,9 @@ dependencies = [
 
 [[package]]
 name = "pontemesh-sdk-core"
-version = "0.4.1"
+version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6b9cbe407eb3a949f41011fe8d890a8abd14aca671290c22e833529a60b046ac"
+checksum = "32f8c274e8eec2934c176aae9772b12a4a3b3b99857c162e030a4f427bc7ac72"
 dependencies = [
  "base64 0.23.1",
  "fs2",
@@ -4129,6 +4129,7 @@ dependencies = [
  "libp2p",
  "reqwest",
  "serde",
+ "serde_bytes",
  "serde_json",
  "sha2 0.11.0",
  "tempfile",
@@ -4796,6 +4797,16 @@ checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
 dependencies = [
  "serde_core",
  "serde_derive",
+]
+
+[[package]]
+name = "serde_bytes"
+version = "0.11.19"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a5d440709e79d88e51ac01c4b72fc6cb7314017bb7da9eeff678aa94c10e3ea8"
+dependencies = [
+ "serde",
+ "serde_core",
 ]
 
 [[package]]

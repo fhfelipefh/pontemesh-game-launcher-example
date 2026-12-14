@@ -1,13 +1,13 @@
 [package]
 name = "pontemesh-game-launcher-example"
-version = "0.3.2"
+version = "0.3.3"
 edition = "2021"
 license = "Apache-2.0"
 repository = "https://github.com/fhfelipefh/pontemesh-game-launcher-example"
 default-run = "pontemesh-game-launcher-example"
 
 [dependencies]
-pontemesh-sdk-core = "0.4.1"
+pontemesh-sdk-core = "0.5.0"
 fs2 = "0.4"
 rand = "0.10"
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "multipart", "rustls-tls"] }
